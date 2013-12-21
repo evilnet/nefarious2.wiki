@@ -1,1 +1,1 @@
-Welcome to the nefarious2 wiki!
+Nefarious2 is almost ready! We need help testing it. Stop by irc://irc.afternet.org/evilnet for information
