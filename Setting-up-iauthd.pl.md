@@ -25,24 +25,24 @@ Simply copy `nefarious2/tools/iauthd.pl` somewhere. I suggest putting it in the 
 
 ## Description of config directives:
 
-### POLICY: 
+### `POLICY`: 
 see docs/readme.iauth section on Set Policy Options
 
-### DNSTIMEOUT:
+### `DNSTIMEOUT`:
 seconds to time out for DNSBL lookups. Default is 5
 
-### DNSBL <key=value [key=value..]>
+### `DNSBL <key=value [key=value..]>`
 where keys are:
-*  server   -  dnsbl server to look up, eg dnsbl.sorbs.net
-*  bitmask  -  matches if response is true after being bitwise-and'ed with mask
-*  index    -  matches if response is exactly index (comma separated values ok)
-*  class    -  assigns the user to the named class
-*  mark     -  marks the user with the given mark
-*  block    -  all - blocks connection if matched
-               anonymous - blocks connection unless LOC/SASL
-*  whitelist-  listed users wont be blocked by any rbl            
+*  `server`   -  dnsbl server to look up, eg dnsbl.sorbs.net
+*  `bitmask`  -  matches if response is true after being bitwise-and'ed with mask
+*  `index`    -  matches if response is exactly index (comma separated values ok)
+*  `class`    -  assigns the user to the named class
+*  `mark`     -  marks the user with the given mark
+*  `block`    -  all - blocks connection if matched
+                 anonymous - blocks connection unless LOC/SASL
+*  `whitelist`-  listed users wont be blocked by any rbl            
 
-### DEBUG:      - values greater than 0 turn iauth debugging on in the ircd
+### `DEBUG`:      - values greater than 0 turn iauth debugging on in the ircd
 
 # Example:
 
