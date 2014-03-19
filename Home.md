@@ -1,6 +1,6 @@
 Nefarius2 is here!
 
-Nefarious2 is the IRC server component (ircd) of Evilnet. It provides a standards based service to allow any IRC client to connect. Nefarious2 is based on Undernet's ircu2.10.11.07, but it has several optional extensions available over stock ircu:
+Nefarious2 is the IRC server component (ircd) of Evilnet. It provides a standards based service to allow any IRC client to connect. Nefarious2 is based on Undernet's ircu2.10.12.14, but it has several optional extensions available over stock ircu:
 
 * The `CHECK` command to show detailed user info to opers
 * oplevels
