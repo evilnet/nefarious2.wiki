@@ -71,9 +71,7 @@ cd ~/ircd
 
 Configuration
 ---------------
-Next grab this stripped down [example ircd.conf](http://www.afternet.org/downloads/ircd.conf) file and put it in the install directory as ~/ircd/ircd.conf
-
-(Editors note to self...TODO: de-afternetize that file and host it on sourceforge somewhere)
+Next copy the example.conf from docs/ and customize it:
 
 Lets take a moment now to talk about working with linux/*nix and editing config files. First of all, ircds need all their files to be in UNIX line ending format. Files you save on windows or on a mac will not be ok. This is one of our most common questions [in the support channel](irc://irc.afternet.org/#evilnet) so let me say it again: do not edit the ircd.conf on your windows computer and copy it to your *nix host. It is time to learn how to edit files over ssh.  If you are of good character and strong heart, I suggest taking a moment to teach yourself how to use vi. Caution: if you run vi without first reading the directions, you're gonna have a bad time. [Try this tutorial](http://www.openvim.com/tutorial.html) or google for many many others.  If you are weak and wussy, you can use the nano editor which is easier to grasp without reading. both vi and nano are almost ALWAYS available. Caution though, nano wraps lines by default which will break things badly. Always use "nano -w <nameoffile>" to disable wrapping, or put "set nowrap" in your ~/.nanorc file.
 
