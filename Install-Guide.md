@@ -37,8 +37,8 @@ Check out the nefarious repository:
 ~~~~~~~~~~~~
 :::bash
 cd
-hg clone http://hg.code.sf.net/p/evilnet/nefarious nefarious
-cd nefarious
+git clone https://github.com/evilnet/nefarious2.git
+cd nefarious2
 ~~~~~~~~~~~~
 
 You now have a directory called nefarious which contains the ircd source code. Note: the install directory will be different than the source directory.
