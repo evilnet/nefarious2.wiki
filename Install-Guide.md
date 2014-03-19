@@ -1,3 +1,7 @@
+NOTE: This is the nef 1.3 install guide. Please help us by updating it for nefarious2
+
+***
+
 This guide will walk you through installing the latest nefarious 1.3 ircd with a simplified basic configuration.
 
 This guide assumes you know how to use a unix command line (bash or similar) and will provide some debian/ubuntu specific tips. If you are unfamiliar with the command line please see <http://linuxcommand.org/> for a tutorial.
