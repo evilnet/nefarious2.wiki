@@ -2,7 +2,7 @@ NOTE: This is the nef 1.3 install guide. Please help us by updating it for nefar
 
 ***
 
-This guide will walk you through installing the latest nefarious 1.3 ircd with a simplified basic configuration.
+This guide will walk you through installing the latest nefarious 2 ircd with a simplified basic configuration.
 
 This guide assumes you know how to use a unix command line (bash or similar) and will provide some debian/ubuntu specific tips. If you are unfamiliar with the command line please see <http://linuxcommand.org/> for a tutorial.
 
@@ -11,7 +11,7 @@ Install Prerequisites
 You will need some other packages installed to follow this example. On ubuntu/debian you can use the software manager, or the command line to install the following. On fedora/redhat/centos you can use the yum command line but the package names may be slightly different.
 
 ~~~~~
-mercurial
+git
 openssl
 libssl-dev
 autoconf
@@ -41,7 +41,7 @@ git clone https://github.com/evilnet/nefarious2.git
 cd nefarious2
 ~~~~~~~~~~~~
 
-You now have a directory called nefarious which contains the ircd source code. Note: the install directory will be different than the source directory.
+You now have a directory called nefarious2 which contains the ircd source code. Note: the install directory will be different than the source directory.
 
 Building
 ----------
@@ -49,6 +49,12 @@ Before we can compile nefarious we must configure the build environment for our 
 
 ~~~~
 ./configure --libdir=$HOME/ircd --mandir=$HOME/ircd --bindir=$HOME/ircd
+~~~~
+
+Alternatively you may also use:
+
+~~~~
+./configure --prefix=$HOME/ircd
 ~~~~
 
 Now the configure script will poke and prod your system to find all its nuances and available c libraries. If you are missing something important, the script will stop and tell you. Some features may only be available if you have certain libraries installed, so configure will tell you what its finding. Don't worry too much about the output here if you are new. As long as it completes successfully you can continue. Next we will compile the c source code into binaries (executable code):
@@ -75,7 +81,7 @@ Next copy the example.conf from docs/ and customize it:
 
 Lets take a moment now to talk about working with linux/*nix and editing config files. First of all, ircds need all their files to be in UNIX line ending format. Files you save on windows or on a mac will not be ok. This is one of our most common questions [in the support channel](irc://irc.afternet.org/#evilnet) so let me say it again: do not edit the ircd.conf on your windows computer and copy it to your *nix host. It is time to learn how to edit files over ssh.  If you are of good character and strong heart, I suggest taking a moment to teach yourself how to use vi. Caution: if you run vi without first reading the directions, you're gonna have a bad time. [Try this tutorial](http://www.openvim.com/tutorial.html) or google for many many others.  If you are weak and wussy, you can use the nano editor which is easier to grasp without reading. both vi and nano are almost ALWAYS available. Caution though, nano wraps lines by default which will break things badly. Always use "nano -w <nameoffile>" to disable wrapping, or put "set nowrap" in your ~/.nanorc file.
 
-Now that you have worked out how to edit files, open up the ircd.conf file. You want to modify the General and Admin sections. Be careful to follow the syntax, mismatched curly brackets or quotes will cause failure. Edit only the minimum needed to get the ircd running. Once you know its working you can come back and do more. If you need help with what things do, refer to ircd.example (in the same directory, it was put there helpfully by "make install".
+Now that you have worked out how to edit files, open up the ircd.conf file. You want to modify the General and Admin sections. Be careful to follow the syntax, mismatched curly brackets or quotes will cause failure. Edit only the minimum needed to get the ircd running. Once you know its working you can come back and do more. If you need help with what things do, refer to ircd.example.conf (in the same directory, it was put there helpfully by "make install".
 
 You will want to give yourself an oper block too, so you can oper up later.
 
@@ -85,7 +91,7 @@ You are now ready to start your IRC server. Run:
 ~~~~
 ./ircd
 ~~~~
-NOTE: This is the nef 1.3 install guide. It has not been updated for nefarious2 yet. Please help us by doing so!
+NOTE: This is a slightly modified nef 1.3 install guide. It has not been updated for nefarious2 entirely yet. Please help us finish it!
 
 ***
 
@@ -101,4 +107,4 @@ kill -9 12345     #force process 12345 to stop immediately no matter what
 
 Complete
 ---------
-You now have a basic operational ircd. Theres endless ways to customize it to make it your own. For ideas, see the doc/ directory in the nefarious source.
+You now have a basic operational ircd. There's endless ways to customize it to make it your own. For ideas, see the doc/ directory in the nefarious source.
