@@ -30,7 +30,7 @@ Once you have the above packages installed you are ready to continue.
 Obtaining the Source Code
 -------------------------
 
-Open terminal to the computer which is to host the irc server. In this example we are going to install x3 to a directory called x3 in your home directory. The most recent version of nefarious is stored in a code versioning system called mercurial (hg for short)
+Open terminal to the computer which is to host the irc server. In this example we are going to install x3 to a directory called x3 in your home directory. The most recent version of nefarious is stored in a code versioning system called git.
 
 Check out the nefarious repository:
 
@@ -104,7 +104,7 @@ In that list you can see the ircd process and its process id (PID). Use the pid 
 kill -HUP 12345   #causes ircd process 12345 to re-read ircd.conf
 kill 12345        #asks process 12345 to kindly stop running
 kill -9 12345     #force process 12345 to stop immediately no matter what
-
+~~~~
 Complete
 ---------
 You now have a basic operational ircd. There's endless ways to customize it to make it your own. For ideas, see the doc/ directory in the nefarious source.
