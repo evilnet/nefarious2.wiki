@@ -20,8 +20,8 @@ flex
 libpcre3-dev
 byacc
 libtre
-build-essentials  
-# (On debian/ubuntu build-essentials brings in the
+build-essential
+# (On debian/ubuntu build-essential brings in the
 # c compiler, make, and all common build tools)
 ~~~~~
 
